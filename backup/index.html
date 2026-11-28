@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Website backup · Dany Caissy</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <style>
+    .backup-panel { max-width: 42rem; margin-inline: auto; }
+    .backup-panel .button { white-space: normal; }
+  </style>
+</head>
+<body>
+  <div id="wrapper">
+    <header id="header"><h1><a href="../">Dany Caissy</a></h1></header>
+    <main id="main">
+      <article class="post backup-panel">
+        <header><div class="title"><h2>Website backup</h2></div></header>
+        <p>Download the encrypted site archive for offline recovery.</p>
+        <p>Password hint: <code>Wifi3x0..9..</code></p>
+        <button class="button" type="button" id="download-backup">Download backup</button>
+        <noscript><p>Enable JavaScript to confirm the download.</p></noscript>
+      </article>
+    </main>
+  </div>
+  <script>
+    document.getElementById('download-backup').addEventListener('click', () => {
+      if (window.confirm('Download the website backup?')) {
+        window.location.assign('https://github.com/DanyCaissy/DanyCaissy.com/releases/download/site-backup/backup.kdbx');
+      }
+    });
+  </script>
+</body>
+</html>
